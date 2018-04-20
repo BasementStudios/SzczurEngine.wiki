@@ -52,7 +52,7 @@ font = GUI.getFont("Path/To/Font.ttf");
 color = {255,0,255};
 fontSize = 28;
 text = "Caption on Button";
-size = {28,4}; Ilość znaków mieszczących się w TextArea
+size = {28,4}; --Ilość znaków mieszczących się w TextArea
 ```
 
 ScrollAreaWidget: -- interface:addArea({...})
