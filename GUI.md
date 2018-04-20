@@ -27,26 +27,36 @@ Trochę inne działanie przejawia ScrollArea, gdyż Widgety które wsadzimy do n
 Do każdej klasy dziedziczącej z Widget, wchodzą w sklad jakieś atrybuty oraz atrybuty klasy Widget:
 
 Widget: -- interface:addWidget({...})
+```lua
     position = {200,300};
     visible = true;
     active = true;
+```
 
 ImageWidget: -- interface:addImage({...})
+```lua
     texture = GUI.getTexture("Path/To/Image.png");
+```
 
 TextWidget: -- interface:addText({...})
+```lua
     font = GUI.getFont("Path/To/Font.ttf");
     color = {255,0,255};
     fontSize = 28;
     text = "Caption on Button";
+```
 
 TextAreaWidget: -- interface:addTextArea({...})
+```lua
     font = GUI.getFont("Path/To/Font.ttf");
     color = {255,0,255};
     fontSize = 28;
     text = "Caption on Button";
     size = {28,4}; Ilość znaków mieszczących się w TextArea
+```
 
 ScrollAreaWidget: -- interface:addArea({...})
+```lua
     size = {500,600};
     scrollSpeed = 10;
+```
