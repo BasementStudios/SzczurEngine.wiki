@@ -1,10 +1,11 @@
 System GUI autorstwa Tomasz (Knayder) opiera się na polimorfiźmie i klasie bazowej `Widget`. Wszystkie Widgety dziedziczą z tej klasy.
 Wyróżniamy na razie:
---ImageWidget
---TextWidget
---TextAreaWidget
---ScrollWidget
---Widget
+* ImageWidget
+* TextWidget
+* TextAreaWidget
+* ScrollWidget
+* Widget
+
 Każdy Widget, ma w sobie kontener Widgetów. Można to troszeczkę porównać do HTML'a. Jak wsadzimy jeden Widget w drugi, to przesuwając ten wyżej, przesuwamy także ten, który siedzi w nim. Pozycje Widgetów zawsze podajemy relatywnie do Widgeta matki:
 
 ```lua
