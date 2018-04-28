@@ -6,6 +6,10 @@
 * [Edytor dialogów](#edytor-dialogów)
 * [Edytor dlg](#edytor-dlg)
 * [Edytor logiki](#edytor-logiki)
+  * [Opis głównego okna](#opis-g%C5%82%C3%B3wnego-okna)
+  * [Opis okna wyboru dialogu](#opis-okna-wyboru-dialogu)
+  * [Testowanie dialogu](#testowanie-dialogu)
+  * [Skryptowanie](#skryptowanie)
 * [Edytor postaci](#edytor-postaci)
 
 ## Lista dialogów
@@ -36,7 +40,110 @@
 
 ## Edytor logiki
 
-## Edytor postaci
+### Opis głównego okna
+
+![](https://i.imgur.com/WgqJEZH.png)
+
+Po utworzeniu projektu zobaczymy jedynie to. Start oraz End są to nody reprezentujące start oraz zakończenie dialogu.
+
+Aby stworzyć nowy dialog należy kliknąć prawym przyciskiem myszy na obszar edytora a następnie wybrać `Create options`.
+
+Pojawi się taki node:
+
+![](https://i.imgur.com/u4a0q3X.png)
+
+* Options 3 - nazwa opcji/noda
+* Rename - pozwala zmienić nazwę
+* Trigger - wywołanie opcji
+* Add option - dodaje opcje
+
+Po kliknięciu w `Add option` doda się opcja:
+
+![](https://i.imgur.com/kp1zV0g.png)
+
+### Opis okna wyboru dialogu
+
+Jeżeli klikniemy w `SET` wyświetli się okno w którym będzie można wybrać dialog który ma się odtworzyć (można to również zrobić dla node `Start`):
+
+![](https://i.imgur.com/d5jvnNs.png)
+
+* Node: ... - nazwa noda
+* Set target dialog
+  * E - wyświetli okno edytora dlg
+  * Pole wyboru - lista z dostępnymi dialogami
+* Condition* - dodaje warunek do dialogu
+* Action* - dodaje akcje do dialogu
+
+\* - w tym miejscu można dać jedynie nazwę. Kod można edytować dopiero po wygenerowaniu kodu lua oraz otworzeniu pliku `dialog.lua`
+
+
+Po wybraniu dialogu node będzie wyglądał tak:
+
+![](https://i.imgur.com/hsEPK0p.png)
+
+* 1 - id dialogu
+* Groźba - etykieta dialogu nadawana w edytorze dlg
+
+### Testowanie dialogu
+
+**Należy pamiętać aby node** `Start` **miał ustawiony dialog. Inaczej nie zadziała.**
+
+Mając przygotowany tak dialog można go przetestować
+
+![](https://i.imgur.com/GhlttOK.png)
+
+![](https://i.imgur.com/AJC9YWo.gif)
+
+## Skryptowanie
+
+Aby skryptować opcję wyboru najpierw należy w oknie z dialogiem wybrać Condition i/lub Action oraz odpowiednio nazwać (nazwa pomaga łatwiej odnaleźć odpowiedni kod):
+
+![](https://i.imgur.com/4f433IF.png)
+
+Następnie należy wygenerować kod klikając w przycisk `Generate lua`. Po wygenerowaniu kodu należy odtworzyć plik ze skryptem, aby to zrobić klikniemy w `Show in explorer` i znajdujemy plik `dialog.lua`
+
+w takim kodzie:
+```lua
+local dialog = Dialog.load("dialogs/Miasto/Test/dialog")
+
+
+
+-- Options 3
+
+local options = dialog:newOptions(2)
+
+options.add = {
+	target = 1;
+
+	--b:a(302): Uderz go
+	action = function()
+		
+		end;
+	--e:a(302)
+
+	finishing = true;
+}
+
+
+dialog:startWith(2)
+dialog:play()
+```
+
+Można dostrzec naszą nazwę:
+
+```lua
+--b:a(302): Uderz go
+action = function()
+	
+	end;
+--e:a(302)
+```
+
+W tym miejscu można pisać kod. Nawet jeśli wygenerujemy kod od nowa to region w tak przygotowanych komentarzach **nigdy nie zniknie**.
+
+**Ważne by nie ruszać samych komentarzy bo może się to źle skończyć.**
+
+## Edytor postaci 
 
 
 
