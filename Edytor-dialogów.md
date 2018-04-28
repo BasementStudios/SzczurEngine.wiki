@@ -20,6 +20,17 @@
 * New - tworzy nowe dialogi
 
 ## Edytor dialogów
+![](https://i.imgur.com/8Ocw9eS.png)
+
+* Path: ... - ścieżka do folderu aktualnego projektu
+* Test dialog - pozwala przetestować dialog
+* Stop dialog - zatrzymuje aktualnie odtwarzany dialog
+* Show in explorer - Otwiera folder projektu w eksploratorze plików
+* Save - zapisuje cały projekt
+* Generate lua - generuje plik `dialog.lua`
+* Characters Manager - wyświetla okno z [edytorem postaci](#edytor-postaci)
+* Dlg Editor - wyświetla okno z [edytorem plików dlg](#edytor-logiki)
+* Node Editor - wyświetla okno z [edytorem logiki]((#edytor-logiki))
 
 ## Edytor dlg
 
