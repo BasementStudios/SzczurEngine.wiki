@@ -34,7 +34,7 @@
 * Generate lua - generuje plik `dialog.lua`
 * Characters Manager - wyświetla okno z [edytorem postaci](#edytor-postaci)
 * Dlg Editor - wyświetla okno z [edytorem plików dlg](#edytor-logiki)
-* Node Editor - wyświetla okno z [edytorem logiki]((#edytor-logiki))
+* Node Editor - wyświetla okno z [edytorem logiki](#edytor-logiki)
 
 ## Edytor dlg
 
