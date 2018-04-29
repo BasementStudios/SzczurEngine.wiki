@@ -37,6 +37,36 @@
 * Node Editor - wyświetla okno z [edytorem logiki](#edytor-logiki)
 
 ## Edytor dlg
+![](https://i.imgur.com/aBjKPQd.png)
+
+### Pojęcia
+
+* `Minor` - główna część dialogu
+* `Minor` - część *głównej części dialogu* odpalana z rzędu w trakcie trwania danego `Majoru`
+
+### Opis Działania
+
+* Suwak i Przycisk `PLAY/PAUSE` - odtwarzacz audio dialogu
+* Górny pasek z liczbami to lista głównych części dialogu (`Majors`)
+* Dolny pasek z liczbami to lista części *majoru* (`Minors`)
+* Label - jest to etykieta wyświetlana przy wyborze opcji dialogowej
+* `00:00 - 00:50` - jest to czas w pliku audio odpowiadające danemu *minorowi*
+* Przyciski nad polami tekstowymi (`00:00`, `00:55`) - są urzywane, aby skopiować aktualny czas suwaka odtwarzacza do odpowiedniego pola tekstowego
+* Przycisk `TEST` - odtwarza cały *Minor*
+* Edytor Kwesti Dialogowych:
+    * Przycisk po lewej stronie - kopiuje czas suwaka odtwarzacza do pola tekstowego obok
+    * `00:10` - czas, od którego rozpoczyna się dana kwestia dialogowa
+    * `Witaj!` - kwestia dialogowa
+    * `Cedmin` - postać, która mówi daną kwestię dialogową (załadowana w [edytorze postaci](#edytor-postaci))
+    * Przycisk `P` - odtwarza daną kwestię dialogową
+    * `-`, `+` - odpowiednio usuwają lub dodają kolejne kwestie dialogowe
+
+### Skróty Klawiszowe w DLG Editor
+
+* [ `Ctrl` + `Tab` ] - otwiera kolejny `Minor`
+* [ `Ctrl` + `Shift` + `Tab` ] - otwiera poprzedni `Minor`
+* [ `Ctrl` + `+` ] - dodaje kolejny `Minor`
+* [ `Ctrl` + `-` ] - usuwa ostatni `Minor`
 
 ## Edytor logiki
 
@@ -144,6 +174,13 @@ W tym miejscu można pisać kod. Nawet jeśli wygenerujemy kod od nowa to region
 **Ważne by nie ruszać samych komentarzy bo może się to źle skończyć.**
 
 ## Edytor postaci 
+![](https://i.imgur.com/fuuFIDu.png)
+
+* Kółko informuje nas o tym, czy obrazek postaci został już załadowany
+* `Cedmin` - nazwa postaci
+* `Load` - otwiera okno ładowania obrazka postaci
+* `-` - usuwa Postać
+* `+` - dodaje kolejną postać
 
 
 
