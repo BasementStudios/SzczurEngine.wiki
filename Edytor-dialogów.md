@@ -67,6 +67,7 @@
 * [ `Ctrl` + `Shift` + `Tab` ] - otwiera poprzedni `Minor`
 * [ `Ctrl` + `+` ] - dodaje kolejny `Minor`
 * [ `Ctrl` + `-` ] - usuwa ostatni `Minor`
+* [ `Space` ] - Play/Pause (odtwarzacz audio dialogu)
 
 ## Edytor logiki
 
