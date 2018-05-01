@@ -37,7 +37,7 @@
 * Node Editor - wyświetla okno z [edytorem logiki](#edytor-logiki)
 
 ## Edytor dlg
-![](https://i.imgur.com/aBjKPQd.png)
+![](https://i.imgur.com/Sp7DQRR.png)
 
 ### Pojęcia
 
@@ -47,8 +47,10 @@
 ### Opis Działania
 
 * Suwak i Przycisk `PLAY/PAUSE` - odtwarzacz audio dialogu
-* Górny pasek z liczbami to lista głównych części dialogu (`Majors`)
-* Dolny pasek z liczbami to lista części *majoru* (`Minors`)
+* `[0] Przywitanie` - ID + nazwa aktualnego **majoru**
+* `[0] Start` - ID + nazwa aktualnego **minoru**
+* `Add`, `Remove` - Dodają/Usuwają Major/Minor
+* `Rename` - Wyświetla [okno zmiany nazwy Majoru/Minoru](#okno-zmiany-nazwy)
 * Label - jest to etykieta wyświetlana przy wyborze opcji dialogowej
 * `00:00 - 00:50` - jest to czas w pliku audio odpowiadające danemu *minorowi*
 * Przyciski nad polami tekstowymi (`00:00`, `00:55`) - są urzywane, aby skopiować aktualny czas suwaka odtwarzacza do odpowiedniego pola tekstowego
@@ -68,6 +70,12 @@
 * [ `Ctrl` + `+` ] - dodaje kolejny `Minor`
 * [ `Ctrl` + `-` ] - usuwa ostatni `Minor`
 * [ `Space` ] - Play/Pause (odtwarzacz audio dialogu)
+
+### Okno Zmiany Nazwy
+![](https://i.imgur.com/KhoKeZp.png)
+
+* [ `Enter` ] - To samo co przycik `OK`
+* [ `Escape` ] - To samo co przycisk `CANCEL`
 
 ## Edytor logiki
 
