@@ -151,10 +151,12 @@ Camera
 	> Entity& getEntity()
     > void setVelocity(float)
     > float getVelocity()
+    > void setSmoothness(float)
+    > float getSmoothness()
     > void setLock(bool)
     > bool getLock()
-    > void setStickToPlayer(bool)
-    > bool getStickToPlayer()
+    > void stickToPlayer()
+    > void stickTo(Entity*)
 
 	Entity methods:
 	> Camera& camera()
