@@ -427,3 +427,12 @@ Echo
 - - - - - - - - - - - - - - - - - - - - - - - - -
 
 ```
+```
+[ Detail : Clock ]
+
+    // Example of using:
+    local clock = Utility.Clock.new()
+    clock:restart()
+    if clock:elapsed() > 5.00 then print("5 seconds after restart")
+
+```
