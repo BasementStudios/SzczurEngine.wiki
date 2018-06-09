@@ -226,3 +226,201 @@ Trace
 
 	Entity methods:
 ```
+```
+[ Music ]
+
+Dot methods:
+    
+    > void play(string playlistName)
+    > void play(string playlistName, string fileName)
+
+    > void pause()
+    > void stop()
+
+    > bool includes(string playlistName, string fileName)
+
+    // PlayingModes:
+    //   0 - Random,
+    //   1 - Orderly,
+    //   2 - Single
+    > void setPlayingMode(string playlistName, int mode)
+
+    > void setVolume(string playlistName, float volume)
+    > void setVolume(string playlistName, float volume, string fileName)
+    > void getVolume(string fileName)
+
+    > RatMusic& get(string fileName)
+    > RatMusic& getCurrentPlaying(string fileName)
+
+    > void loadPlaylistFromJson(string playlistName)
+
+    > void addPlaylist(string playlistName, string fileName, ...)
+
+    > void addToPlaylist(string playlistName, string fileName, ...)
+
+    > void removeFromPlaylist(string playlistName)
+    > void removeFromPlaylist(string playlistName, string fileName)
+    
+    > Equalizer& getEqualizer(string fileName)
+    > Reverb& getReverb(string fileName)
+    > Echo& getEcho(string fileName)
+
+    > void cleanEqualizer(string fileName)
+    > void cleanReverb(string fileName)
+    > void cleanEcho(string fileName)
+
+    > void cleanEffects()
+    
+    > void setGlobalEffects()
+
+```
+```
+[ Sound ]
+
+Dot methods:
+    
+    > void load(string fileName)
+
+    > bool newSound(string name, string fileName)
+
+    > void eraseSounds() 
+    > void eraseSingleSound(string fileName) 
+
+    // Returns id of the Sound
+    > int getSound(string fileName) 
+
+    > void play() 
+    > void pause() 
+    > void stop()
+
+    > void play(string fileName) 
+    > void pause(string fileName) 
+    > void stop(string fileName)  
+
+    > void setVolume() 
+    > void setPitch()
+
+    > void setVolume(float value, string fileName) 
+    > void setPitch(float value, string fileName)
+
+    > void setLoop(bool loop, string fileName)  
+    > bool getLoop(string fileName) 
+    > void changeLoop(string fileName)  
+    > void changeLoop()
+
+    > int getSize() 
+
+    > void setOffset(string fileName, float begineT, float endT) 
+    > float getLength(string fileName) 
+    > string getName(int id) 
+
+```
+```
+[ AudioEffects ]
+
+- - - - - - - - - - - - - - - - - - - - - - - - -
+Equalizer
+
+    Methods:
+
+    // [Range: 50.0 - 800.0] [Default: 200.0]
+    > void lowCutoff(float value)
+    
+    // [Range: 0.126 - 7.943] [Default: 1.0]
+    > void lowGain(float value)
+
+
+    // [Range: 200.0 - 3000.0] [Default: 500.0]
+    > void lowMidCenter(float value)
+
+    // [Range: 0.01 - 1.0] [Default: 1.0]
+    > void lowMidWidth(float value)
+
+    // [Range: 0.126 - 7.943] [Default: 1.0]
+    > void lowMidGain(float value)
+
+
+    // [Range: 1000.0 - 8000.0] [Default: 3000.0]
+    > void highMidCenter(float value)
+
+    // [Range: 0.01 - 1.0] [Default: 1.0]
+    > void highMidWidth(float value)
+
+    // [Range: 0.126 - 7.943] [Default: 1.0]
+    > void highMidGain(float value)
+
+
+    // [Range: 4000.0 - 16000.0] [Default: 6000.0]
+    > void highCutoff(float value)
+
+    // [Range: 0.0 - 0.207] [Default: 0.1]
+    > void highGain(float value)
+
+- - - - - - - - - - - - - - - - - - - - - - - - -
+Reverb
+
+    Methods:
+
+
+    // [Range: 0.0 - 1.0] [Default: 1.0]
+    > void density(float value)
+
+    // [Range: 0.0 - 1.0] [Default: 1.0]
+    > void diffusion(float value)
+
+    // [Range: 0.0 - 1.0] [Default: 0.32]
+    > void gain(float value)
+
+    // [Range: 0.0 - 1.0] [Default: 0.89]
+    > void gainHf(float value)
+
+    // [Range: 0.1 - 20.0] [Default: 1.49]
+    > void decayTime(float value)
+
+    // [Range: 0.1 - 2.0] [Default: 0.83]
+    > void decayHfRatio(float value)
+
+    // [Range: 0.0 - 3.16] [Default: 0.05]
+    > void reflectionsGain(float value) 
+
+    // [Range: 0.0 - 0.3] [Default: 0.007]
+    > void reflectionsDelay(float value)
+
+    // [Range: 0.0 - 0.1] [Default: 0.011]
+    > void lateReverbDelay(float value)
+
+    // [Range: 0.0 - 10.0] [Default: 1.26]
+    > void lateReverbGain(float value)
+
+    // [Range: 0.892 - 1.0] [Default: 0.994]
+    > void airAbsorptionGainHf(float value)
+
+    // [Range: 0.0 - 10.0] [Default: 0.0]
+    > void roomRolloffFactor(float value)
+
+    // [Default: true]
+    > void decayHfLimit(bool value)
+
+- - - - - - - - - - - - - - - - - - - - - - - - -
+Echo
+
+    Methods:
+
+    // [Range: 0.0 - 0.207] [Default: 0.1]
+    > void delay(float value)
+
+    // [Range: 0.0 - 0.404] [Default: 0.1]
+    > void lrDelay(float value)
+
+    // [Range: 0.0 - 0.99] [Default: 0.5]
+    > void damping(float value)
+
+    // [Range: 0.0 - 1.0] [Default: 0.5]
+    > void feedback(float value)
+
+    // [Range: -1.0 - 1.0] [Default: -1.0]
+    > void spread(float value)
+
+- - - - - - - - - - - - - - - - - - - - - - - - -
+
+```
