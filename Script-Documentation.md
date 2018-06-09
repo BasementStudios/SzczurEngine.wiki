@@ -103,6 +103,9 @@ Methods:
 	// Set entity name
 	void setName(string newName)
 
+	// Get scene where entity is
+	Scene& getScene()
+
 	// Creating variables
 	// e.g.
 	local e = World.getScene():getEntity("myEntity")
@@ -227,7 +230,7 @@ Trace
 	Entity methods:
 ```
 ```
-[ Music ]
+!NEED_FIX [ Music ]
 
 Dot methods:
     
