@@ -13,17 +13,21 @@ SzczurEngine/
 
 3. Do folderu Engine w głównym katalogu projektu klonujemy repo. Wszystkie pliki repo powinny być w folderze `SzczurEngine/src/Engine/SzczurEngine` ![](https://i.imgur.com/8VW30ud.png)
 
+1. Uruchamiamy skrypty `copy_libs.bat` aby skopiować dllki oraz `copy_assets.bat` aby skopiować assety z repo
+
 1. Włączamy plik `SzczurEngine.sln`
 
 1. Po uruchomieniu się programu powinniśmy zobaczyć coś takiego 
 
 ![](https://i.imgur.com/0IASQde.png)
 
-6. Teraz trzeba dodać pliki do projektu. Aby to zrobić należy kliknąć w katalog `src` i następnie wybrać opcję `Include In Project`
+7. Teraz trzeba dodać pliki do projektu. Aby to zrobić należy kliknąć w katalog `src` i następnie wybrać opcję `Include In Project`
 
 ![](https://i.imgur.com/nEK8IvR.png)
 
-7. Teraz wystarczy skompilować.
+8. Ostatnim krokiem jest ustawienie projektu `Engine` jako projekt startowy. Aby to zrobić klikamy prawym na `Engine` i wybieramy `Set as StartUp Project`
+
+1. Teraz wystarczy skompilować.
 
 1. Na końcu trzeba skopiować folder z repo `out/Assets` do `bin/x64/Debug/` i/lub `bin/x64/Release/`
 
@@ -46,8 +50,6 @@ SzczurEngine/
 ![](https://i.imgur.com/Fd841FO.png)
 
 3. Klikamy ponownie w `Show all files`
-
-1. A następnie klikamy prawym przyciskiem myszy na `src` i wybieramy `Include In Project`
 
 ## Inny dziwny problem
 Pisać do **H4RRY#8026**
