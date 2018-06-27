@@ -48,3 +48,6 @@ SzczurEngine/
 3. Klikamy ponownie w `Show all files`
 
 1. A następnie klikamy prawym przyciskiem myszy na `src` i wybieramy `Include In Project`
+
+## Inny dziwny problem
+Pisać do **H4RRY#8026**
