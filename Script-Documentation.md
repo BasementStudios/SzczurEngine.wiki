@@ -234,28 +234,32 @@ Trace
 
 Dot methods:
     
-    > void play(string playlistName)
-    > void play(string playlistName, string fileName)
+    > void play(unsigned int musicTrack, string playlistName)
+    > void play(unsigned int musicTrack, string playlistName, string fileName)
 
     > void pause()
+    > void pause(int musicTrack)
+
     > void stop()
+    > void stop(int musicTrack)
 
     > bool includes(string playlistName, string fileName)
 
     // PlayingModes:
-    //   0 - Random,
-    //   1 - Orderly,
-    //   2 - Single
-    > void setPlayingMode(string playlistName, int mode)
+    //   Random,
+    //   Orderly,
+    //   Single
+    > void setPlayingMode(string playlistName, PlayingMode mode)
 
-    > void setVolume(string playlistName, float volume)
-    > void setVolume(string playlistName, float volume, string fileName)
+    > void setVolume(float volume)
+    > void setVolume(float volume, string playlistName)
+    > void setVolume(float volume, string playlistName, string fileName)
     > void getVolume(string fileName)
 
     > RatMusic& get(string fileName)
-    > RatMusic& getCurrentPlaying(string fileName)
+    > RatMusic* getCurrentPlaying(unsigned int musicTrack)
 
-    > void loadPlaylistFromJson(string playlistName)
+    > void loadPlaylistFromJson(string fileName)
 
     > void addPlaylist(string playlistName, string fileName, ...)
 
@@ -275,47 +279,6 @@ Dot methods:
     > void cleanEffects()
     
     > void setGlobalEffects()
-
-```
-```
-[ Sound ]
-
-Dot methods:
-    
-    > void load(string fileName)
-
-    > bool newSound(string name, string fileName)
-
-    > void eraseSounds() 
-    > void eraseSingleSound(string fileName) 
-
-    // Returns id of the Sound
-    > int getSound(string fileName) 
-
-    > void play() 
-    > void pause() 
-    > void stop()
-
-    > void play(string fileName) 
-    > void pause(string fileName) 
-    > void stop(string fileName)  
-
-    > void setVolume() 
-    > void setPitch()
-
-    > void setVolume(float value, string fileName) 
-    > void setPitch(float value, string fileName)
-
-    > void setLoop(bool loop, string fileName)  
-    > bool getLoop(string fileName) 
-    > void changeLoop(string fileName)  
-    > void changeLoop()
-
-    > int getSize() 
-
-    > void setOffset(string fileName, float begineT, float endT) 
-    > float getLength(string fileName) 
-    > string getName(int id) 
 
 ```
 ```
