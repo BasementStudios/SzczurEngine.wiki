@@ -123,6 +123,7 @@ Armature
 	Methods:
 	> void play(string animationName, int playTimes)
 	> void fadeIn(string animationName, float fadeInTime, int playTimes)
+	> void playOnce(string animationName, float fadeInTime)
 	> void setFlipX(bool)
 	> void setSpeed(float)
 	> Entity& getEntity()
