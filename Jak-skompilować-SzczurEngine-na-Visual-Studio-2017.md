@@ -1,6 +1,6 @@
 # Jak skompilować SzczurEngine na Visual Studio 2017
 
-1. Pobieramy projekt z tego [linku](https://drive.google.com/open?id=1Dy3kBk4eVfYfprNuyeQdo80D6xNM7H3_) (84 MB)
+1. Pobieramy projekt z tego [linku](https://drive.google.com/open?id=1Dy3kBk4eVfYfprNuyeQdo80D6xNM7H3_) (65 MB)
 
 1. Wypakowujemy do jakiegoś folderu i potem jeszcze do jednego. Np.: `SzczurEngine/src`. Jest to wymagane ponieważ po kompilacji stworzą się jeszcze 3 foldery i będzie to wyglądać tak:
 ```
