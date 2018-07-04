@@ -18,8 +18,11 @@
 
 Vars:
 	Keyboard:
-		> Key_W, Key_A ...
-			... W, S, A, D, Space, Left, Right, Up, Down
+		> Key_A, Key_B ...
+			A-Z, Num0-Num9, Escape, LControl, LShift, LAlt, LSystem, RControl, RShift, RAlt, RSystem, Menu, 
+                        LBracket, RBracket, SemiColon, Comma, Period, Quote, Slash, BackSlash, Tilde, Equal, Dash, Space, 
+                        Return, BackSpace, Tab, PageUp, PageDown, End, Home, Insert, Delete, Add, Subtract, Multiply, 
+                        Divide, Left, Right, Up, Down, Numpad0-Numpad9, F1-F15, Pause
 	Mouse:
 		// Empty
 
