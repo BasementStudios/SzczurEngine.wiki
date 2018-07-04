@@ -128,7 +128,7 @@ Methods:
 [ World : Components ]
 
 Armature
-	Methods:
+    Methods:
 	> void play(string animationName, int playTimes)
 	> void fadeIn(string animationName, float fadeInTime, int playTimes)
 	> void playOnce(string animationName, float fadeInTime)
@@ -136,12 +136,12 @@ Armature
 	> void setSpeed(float)
 	> Entity& getEntity()
 
-	Entity methods:
+    Entity methods:
 	> Armature& armature()
 	> Armature& addArmatureComponent()
 - - - - - - - - - - - - - - - - - - - - - - - - -
 Base	
-	Entity methods:
+    Entity methods:
 	> void move(Vec3 delta)
 	> void setPosition(Vec3)
 	> Vec3 getPosition()
