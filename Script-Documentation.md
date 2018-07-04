@@ -59,11 +59,11 @@ Dot methods:
 	> void setCurrentScene(string sceneName) 
 
 	// Set current scene
-    // @fadeTime in sec
+        // @fadeTime in sec
 	> void fadeIntoScene(Scene&, float fadeTime)
 
 	// Set current scene by name
-    // @fadeTime in sec
+        // @fadeTime in sec
 	> void fadeIntoScene(string sceneName, float fadeTime) 
 
 	// Get holder to manage textures
