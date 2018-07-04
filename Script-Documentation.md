@@ -159,18 +159,18 @@ Base
 
 - - - - - - - - - - - - - - - - - - - - - - - - -
 Camera
-	Methods:
+    Methods:
 	> Entity& getEntity()
-    > void setVelocity(float)
-    > float getVelocity()
-    > void setSmoothness(float)
-    > float getSmoothness()
-    > void setLock(bool)
-    > bool getLock()
-    > void stickToPlayer()
-    > void stickTo(Entity*)
+        > void setVelocity(float)
+        > float getVelocity()
+        > void setSmoothness(float)
+        > float getSmoothness()
+        > void setLock(bool)
+        > bool getLock()
+        > void stickToPlayer()
+        > void stickTo(Entity*)
 
-	Entity methods:
+    Entity methods:
 	> Camera& camera()
 	> Camera& addCameraComponent()
 
@@ -190,72 +190,72 @@ Collider
    	> void setDynamic(bool dynamic) // can be moved by other collider
 	> Entity& getEntity()
 
-	Entity methods:
+    Entity methods:
 	> Collider& collider()
 	> Collider& addColidderComponent()
 
 - - - - - - - - - - - - - - - - - - - - - - - - -
 Interactable
-	Methods:
-    > void setDistance(float distance)
-    > float getDistance()
-    > void setHeight(float height)
-    > float getHeight()
+    Methods:
+        > void setDistance(float distance)
+        > float getDistance()
+        > void setHeight(float height)
+        > float getHeight()
 	> Entity& getEntity()
 
-	Entity methods:
+    Entity methods:
 	> Interactable& interactable()
 	> Interactable& addInteractableComponent()
 
-	Entity callbacks:
+    Entity callbacks:
 	> void onInteraction()
 
 - - - - - - - - - - - - - - - - - - - - - - - - -
 Scriptable
-	Methods:
+    Methods:
 	> string getFilePath()
 	> void runScript(string path)
 	> Entity& getEntity()
 
-	Entity methods:
+    Entity methods:
 	> Scriptable& scriptable()
 	> Scriptable& addScriptableComponent()
 
-	Entity callbacks:
+    Entity callbacks:
 	> onUpdate(float dt)
 	> onInit()
 	> onChangeScene()
 
 - - - - - - - - - - - - - - - - - - - - - - - - -
 Sprite
-	Methods:
+    Methods:
 	> void setTexture(string texturePath)
 	> void setTextureData(TextureData&)
 	> TextureData& getTextureData()
 	> Vec2 getTextureSize()
 	> Entity& getEntity()
 
-	Entity methods:
+    Entity methods:
 	> Sprite& addSpriteComponent()
 	> Sprite& sprite()
 
 - - - - - - - - - - - - - - - - - - - - - - - - -
 Animated Sprite:
     Methods:
-    > void play()
-    > void setLoop(bool loop)
-    > bool isLoop()
-    > void setFrameNum(int frames)
-    > int getFrameNum()
-    > void setFrameSize(int width, int height)
-    > glm::vec2 getFrameSize()
-    > void setRows(int rows)
-    > int getRows()
-    > void setColumns(int columns)
-    > int getColumns()
-    > void setSpeed(float speed)
-    > float getSpeed()
-    > void setTexture(string texturePath)
+        > void play()
+        > void setLoop(bool loop)
+        > bool isLoop()
+        > void setFrameNum(int frames)
+        > int getFrameNum()
+        > void setFrameSize(int width, int height)
+        > glm::vec2 getFrameSize()
+        > void setRows(int rows)
+        > int getRows()
+        > void setColumns(int columns)
+        > int getColumns()
+        > void setSpeed(float speed)
+        > float getSpeed()
+        > void setTexture(string texturePath)
 	> void setTextureData(TextureData&)
 	> TextureData& getTextureData()
 	> Vec2 getTextureSize()
@@ -267,7 +267,7 @@ Animated Sprite:
 
 - - - - - - - - - - - - - - - - - - - - - - - - -
 Trace
-	Methods:
+    Methods:
 	> void play()
 	> void stop()
 	> void pause()
@@ -275,17 +275,17 @@ Trace
 	> void setTimeline(int id)
 	> Entity& getEntity()
 
-	Entity methods:
+    Entity methods:
 	> Trace& addTraceComponent()
 	> Trace& trace()
 
 - - - - - - - - - - - - - - - - - - - - - - - - -
 Trigger
-	Methods:
+    Methods:
 
-	Entity methods:
+    Entity methods:
 
-	Entity callbacks:
+    Entity callbacks:
 	> onEnter()
 	> onInside()
 	> onLeave()
