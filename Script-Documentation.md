@@ -58,6 +58,14 @@ Dot methods:
 	// Set current scene by name
 	> void setCurrentScene(string sceneName) 
 
+	// Set current scene
+    // @fadeTime in sec
+	> void fadeIntoScene(Scene&, float fadeTime)
+
+	// Set current scene by name
+    // @fadeTime in sec
+	> void fadeIntoScene(string sceneName, float fadeTime) 
+
 	// Get holder to manage textures
 	> &TextureDataHolder getTextureDataHolder()
 ```
@@ -167,6 +175,26 @@ Camera
 	> Camera& addCameraComponent()
 
 - - - - - - - - - - - - - - - - - - - - - - - - -
+Collider
+    Methods:
+   	> void move(float x, float y, float z) // move if can
+   	> bool isCircleCollider()
+   	> void setCircleCollider(bool circleCollider)
+   	> void setCircleRadius(float radius)
+   	> float getCircleRadius()
+   	> void setBoxCollider(bool boxCollider)
+   	> bool isBoxCollider()
+   	> void setBoxSize(float x, float y)
+   	> glm::vec2 getBoxSize()
+   	> bool isDynamic()
+   	> void setDynamic(bool dynamic) // can be moved by other collider
+	> Entity& getEntity()
+
+	Entity methods:
+	> Collider& collider()
+	> Collider& addColidderComponent()
+
+- - - - - - - - - - - - - - - - - - - - - - - - -
 Interactable
 	Methods:
     > void setDistance(float distance)
@@ -212,12 +240,39 @@ Sprite
 	> Sprite& sprite()
 
 - - - - - - - - - - - - - - - - - - - - - - - - -
+Animated Sprite:
+    Methods:
+    > void play()
+    > void setLoop(bool loop)
+    > bool isLoop()
+    > void setFrameNum(int frames)
+    > int getFrameNum()
+    > void setFrameSize(int width, int height)
+    > glm::vec2 getFrameSize()
+    > void setRows(int rows)
+    > int getRows()
+    > void setColumns(int columns)
+    > int getColumns()
+    > void setSpeed(float speed)
+    > float getSpeed()
+    > void setTexture(string texturePath)
+	> void setTextureData(TextureData&)
+	> TextureData& getTextureData()
+	> Vec2 getTextureSize()
+	> Entity& getEntity()
+
+    Entity methods:
+	> SpriAnimatedSprite& addAnimatedSpriteComponent()
+	> AnimatedSprite& animatedSprite()
+
+- - - - - - - - - - - - - - - - - - - - - - - - -
 Trace
 	Methods:
-	> void pause();
-	> void resume();
-	> void setTimeline(int id);
-	> void stop();
+	> void play()
+	> void stop()
+	> void pause()
+	> void resume()
+	> void setTimeline(int id)
 	> Entity& getEntity()
 
 	Entity methods:
@@ -225,12 +280,16 @@ Trace
 	> Trace& trace()
 
 - - - - - - - - - - - - - - - - - - - - - - - - -
-!INCOMPLETE Trigger
+Trigger
 	Methods:
 
 	Entity methods:
-```
-```
+
+	Entity callbacks:
+	> onEnter()
+	> onInside()
+	> onLeave()
+
 [ Music ]
 
 Dot methods:
