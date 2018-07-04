@@ -285,10 +285,37 @@ Trace
 - - - - - - - - - - - - - - - - - - - - - - - - -
 Trigger
     Methods:
+        /// Type
+        // @type: None = 0, ChangeScene = 1, Overlaping = 2
+        > void setType(int type)
+        > int getType()
+
+        // Change Scene
+        > void setScene(std::string scene)
+        > std::string getScene()
+        > void setEntrance(std::string name)
+        > std::string getEntrance()
+
+        /// Shape
+
+        // @shape: Circle = 0, Rectangle = 1
+        > void setShapeType(int shape)
+        > int getShapeType()
+
+        // Circle
+        > void setRadius(float radius)
+        > float getRadius() const;
+
+        // Rectangle
+        > void setRectSize(float x, float y)
+        > glm::vec2 getRectSize()
 
     Entity methods:
+	> Trigger& addTriggerComponent()
+	> Trigger& trigger()
 
     Entity callbacks:
+        // Overlaping
 	> onEnter()
 	> onInside()
 	> onLeave()
