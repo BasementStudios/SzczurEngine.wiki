@@ -172,6 +172,7 @@ Camera
         > bool getLock()
         > void stickToPlayer()
         > void stickTo(Entity*)
+        > void stickTo(float x)
 
     Entity methods:
 	> Camera& camera()
@@ -212,6 +213,34 @@ Interactable
 
     Entity callbacks:
 	> void onInteraction()
+
+- - - - - - - - - - - - - - - - - - - - - - - - -
+Point light
+    Methods:
+    > glm::vec3 getColor()
+    > void setColor(float r, float g, float b)
+
+    > LightPoint::Attenuation getAttenuation()
+    > float getAttenuationConstant()
+    > float getAttenuationLinear()
+    > float getAttenuationQuadratic()
+    > void setAttenuation(LightPoint::Attenuation)
+    > void setAttenuation(float c, float l, float q)
+
+    > glm::vec3 getAmbientFactor()
+    > void setAmbientFactor(float r, float g, float b)
+
+    > glm::vec3 getDiffuseFactor()
+    > void setDiffuseFactor(float r, float g, float b)
+
+    > glm::vec3 getSpecularFactor()
+    > void setSpecularFactor(float r, float g, float b)
+
+    > Entity& getEntity()
+
+    Entity methods:
+    > PointLight& pointLight()
+    > PointLight& addPointLightComponent()
 
 - - - - - - - - - - - - - - - - - - - - - - - - -
 Scriptable
@@ -320,6 +349,8 @@ Trigger
 	> onInside()
 	> onLeave()
 
+```
+```
 [ Music ]
 
 Dot methods:
