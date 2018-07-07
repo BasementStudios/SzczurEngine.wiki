@@ -298,6 +298,18 @@ Animated Sprite:
 	> AnimatedSprite& animatedSprite()
 
 - - - - - - - - - - - - - - - - - - - - - - - - -
+Audio
+    Methods:
+	> SoundBase* get()
+	> SoundBase* add()
+	> void remove()
+	> Entity& getEntity()
+
+    Entity methods:
+	> Audio& addAudioComponent()
+	> Audio& audio()
+
+- - - - - - - - - - - - - - - - - - - - - - - - -
 Trace
     Methods:
 	> void play()
@@ -400,6 +412,62 @@ Dot methods:
     > void cleanEffects()
     
     > void setGlobalEffects()
+
+```
+```
+[ Sound]
+
+Dot methods:
+    
+   > void play()
+   > void pause()
+   > void stop()
+
+   > void setVolume(float soundVolume)
+   > float getVolume()
+
+- - - - - - - - - - - - - - - - - - - - - - - - -
+SoundBase
+
+    Methods:
+
+	> void play()
+	> void stop()
+	> void pause()
+
+        > float getVolume()
+        > void setVolume(float volume)
+
+        > float getPitch()
+        > void setPitch(float pitch)
+
+        > bool isRelativeToListener()
+        > void setRelativeToListener(bool relative)
+
+        > float getAttenuation()
+        > void setAttenuation(float attenuation)
+
+        > float getMinDistance()
+        > void setMinDistance(float minDistance)
+
+        > Vec3 getPosition()
+        > void setPosition(float x, float y, float z)
+
+        > bool getLoop()
+        > void setLoop(bool loop)
+
+        > void setOffset(float beginTime, float endTime)
+        > float getLength()
+        > float getBeginTime()
+        > float getBeginTime()
+  
+        > Equalizer& getEqualizer()
+        > Reverb& getReverb()
+        > Echo& getEcho()
+
+        > void cleanEqualizer()
+        > void cleanReverb()
+        > void cleanEcho()
 
 ```
 ```
