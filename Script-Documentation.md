@@ -690,6 +690,9 @@ UsableItem methods:
     // method which is called before every use of item if the conditions to using item are met we call destroy()
     > sol::function isUsable
 
+    // callback called when item is used
+    >sol::function callback
+
 WearableItem methods:
 
     > void setName(string newName)
