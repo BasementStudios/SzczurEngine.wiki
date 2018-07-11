@@ -600,7 +600,8 @@ Echo
 Methods: 
 
     // Get UsableItem created in JSON file
-    // Warning!!! in case of both Usable and Wearable items you can't use the same variable twice or more e.g. if you want 
+    // Warning!!! in case of both Usable and Wearable items you can't use the 
+    // same variable twice or more e.g. if you want 
     // to add 2 UsableItems you need to call getUsableItem for each one 
     > UsableItem* getUsableItem(string nameId);
 
