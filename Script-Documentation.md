@@ -666,4 +666,43 @@ Methods:
 
     // uses item with given nameId if successfull returns true
     > bool useItem(string nameId)
+
+Equipment variables:
+
+    //enum used when we are replacing item
+    > StatusOfEq::notReplaced NOT_REPLACED
+    > StatusOfEq::replaced REPLACED
+    > StatusOfEq::waiting WAITING
+
+UsableItem methods:
+
+    > void setName(string newName)
+
+    > void setDescription(string newDescription)
+
+    > void setIcon(string pathToIcon)
+
+    // called to confirm that item can be used
+    > void destroy()
+
+UsableItem methods:
+
+    // method which is called before every use of item if the conditions to using item are met we call destroy()
+    > sol::function isUsable
+
+WearableItem methods:
+
+    > void setName(string newName)
+
+    > void setDescription(string newDescription)
+
+    > void setIcon(string pathToIcon)
+
+WearableItem variables:
+
+    // called when we put item on (e.g. when we are selecting ring)
+    > sol::function onActivation
+
+    // called when we take item off (e.g. when we deselect ring)
+    > sol::function onDeactivation
 ```
