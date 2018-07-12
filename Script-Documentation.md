@@ -137,7 +137,8 @@ Armature
     Methods:
 	> void play(string animationName, int playTimes)
 	> void fadeIn(string animationName, float fadeInTime, int playTimes)
-	> void playOnce(string animationName, float fadeInTime)
+	// @waitToEnd - wait to end current animation then play
+	> void playOnce(string animationName, float fadeInTime, bool waitToEnd)
 	> void setFlipX(bool)
 	> void setSpeed(float)
 	> bool isPlaying()
