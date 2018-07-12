@@ -117,6 +117,9 @@ Methods:
 	// Get scene where entity is
 	Scene& getScene()
 
+        // Remove entity in next frame
+        void destroy()
+
 	// Creating variables
 	// e.g.
 	local e = World.getScene():getEntity("myEntity")
@@ -137,6 +140,8 @@ Armature
 	> void playOnce(string animationName, float fadeInTime)
 	> void setFlipX(bool)
 	> void setSpeed(float)
+	> bool isPlaying()
+	> string getCurrentPlayingAnim()
 	> Entity& getEntity()
 
     Entity methods:
