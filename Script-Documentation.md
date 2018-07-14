@@ -631,9 +631,6 @@ Methods:
     // returns number of available slots for UsableItems
     > int getSlotsAmount()
 
-    // change limit of selected rings
-    > void setSelectedRingsLimit(int newLimit)
-
     // returns status of item replacing (NOT_REPLACED, REPLACED or WAITING)
     > statusOfEq getLastChangeStatus()
 
@@ -661,17 +658,10 @@ Methods:
     // checks if we have given amount of items
     > bool hasItem(string nameId, int amount)
 
-    // checks if our chosen amulet have given nameId
-    > bool hasChosenAmulet(string nameId)
-
-    // checks if our armor have given nameId
-    > bool hasArmor(string nameId)
-
-    // checks if our weapon have given nameId
-    > bool hasWeapon(string nameId)
-
     // uses item with given nameId if successfull returns true
     > bool useItem(string nameId)
+
+    > bool hasChosenStone(string nameId)
 
 Equipment variables:
 
