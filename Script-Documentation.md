@@ -311,9 +311,9 @@ Animated Sprite:
 - - - - - - - - - - - - - - - - - - - - - - - - -
 Audio
     Methods:
-	> SoundBase* get()
-	> SoundBase* add()
-	> void remove()
+	> SoundBase* get(string name)
+	> SoundBase* add(string name)
+	> void remove(string name)
 	> Entity& getEntity()
 
     Entity methods:
