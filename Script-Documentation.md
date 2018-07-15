@@ -143,6 +143,11 @@ Armature
 	> void setSpeed(float)
 	> bool isPlaying()
 	> string getCurrentPlayingAnim()
+	// @excludes (optional) - list of slot names that do not need to be replace
+	// example: replaceSkin("Cedmin", "Face", "Sword", "Armor")
+	> void replaceSkin(string armatureName, string... excludes)
+	> void setSlotDisplayIndex(string slotName, int displayIndex)
+	> void setSlotDisplay(string slotName, string displayName)
 	> Entity& getEntity()
 
     Entity methods:
