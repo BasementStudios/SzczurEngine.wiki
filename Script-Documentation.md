@@ -171,6 +171,9 @@ Base
 	> void setOrigin(Vec2)
 	> Vec2 getOrigin()
 
+	> void setVisible(bool)
+	> bool isVisible()
+
 - - - - - - - - - - - - - - - - - - - - - - - - -
 Camera
     Methods:
