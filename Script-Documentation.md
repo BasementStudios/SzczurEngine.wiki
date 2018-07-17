@@ -139,15 +139,18 @@ Armature
 	> void fadeIn(string animationName, float fadeInTime, int playTimes)
 	// @waitToEnd - wait to end current animation then play
 	> void playOnce(string animationName, float fadeInTime, bool waitToEnd, float animationSpeed = 1.f)
+
 	> void setFlipX(bool)
 	> void setSpeed(float)
 	> bool isPlaying()
 	> string getCurrentPlayingAnim()
+
 	// @excludes (optional) - list of slot names that do not need to be replace
 	// example: replaceSkin("Cedmin", "Face", "Sword", "Armor")
 	> void replaceSkin(string armatureName, string... excludes)
 	> void setSlotDisplayIndex(string slotName, int displayIndex)
 	> void setSlotDisplay(string slotName, string displayName)
+
 	> Entity& getEntity()
 
     Entity methods:
@@ -177,16 +180,19 @@ Base
 - - - - - - - - - - - - - - - - - - - - - - - - -
 Camera
     Methods:
-	> Entity& getEntity()
         > void setVelocity(float)
         > float getVelocity()
+
         > void setSmoothness(float)
         > float getSmoothness()
+
         > void setLock(bool)
         > bool getLock()
+
         > void stickToPlayer()
         > void stickTo(Entity*)
         > void stickTo(float x)
+	> Entity& getEntity()
 
     Entity methods:
 	> Camera& camera()
@@ -196,16 +202,22 @@ Camera
 Collider
     Methods:
    	> void move(float x, float y, float z) // move if can
+
    	> bool isCircleCollider()
    	> void setCircleCollider(bool circleCollider)
+
    	> void setCircleRadius(float radius)
    	> float getCircleRadius()
+
    	> void setBoxCollider(bool boxCollider)
    	> bool isBoxCollider()
+
    	> void setBoxSize(float x, float y)
    	> glm::vec2 getBoxSize()
+
    	> bool isDynamic()
    	> void setDynamic(bool dynamic) // can be moved by other collider
+
 	> Entity& getEntity()
 
     Entity methods:
@@ -217,8 +229,10 @@ Interactable
     Methods:
         > void setDistance(float distance)
         > float getDistance()
+
         > void setHeight(float height)
         > float getHeight()
+
 	> Entity& getEntity()
 
     Entity methods:
@@ -289,18 +303,25 @@ Sprite
 Animated Sprite:
     Methods:
         > void play()
+
         > void setLoop(bool loop)
         > bool isLoop()
+
         > void setFrameNum(int frames)
         > int getFrameNum()
+
         > void setFrameSize(int width, int height)
         > glm::vec2 getFrameSize()
+
         > void setRows(int rows)
         > int getRows()
+
         > void setColumns(int columns)
         > int getColumns()
+
         > void setSpeed(float speed)
         > float getSpeed()
+
         > void setTexture(string texturePath)
 	> void setTextureData(TextureData&)
 	> TextureData& getTextureData()
