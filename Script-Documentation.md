@@ -141,6 +141,7 @@ Armature
 	> void playOnce(string animationName, float fadeInTime, bool waitToEnd, float animationSpeed = 1.f)
 
 	> void setFlipX(bool)
+	> bool getFlipX()
 	> void setSpeed(float)
 	> bool isPlaying()
 	> string getCurrentPlayingAnim()
@@ -150,6 +151,7 @@ Armature
 	> void replaceSkin(string armatureName, string... excludes)
 	> void setSlotDisplayIndex(string slotName, int displayIndex)
 	> void setSlotDisplay(string slotName, string displayName)
+	> void setSlotVisibility(string slotName, bool visible)
 
 	> Entity& getEntity()
 
