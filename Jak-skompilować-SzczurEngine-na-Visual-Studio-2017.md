@@ -29,8 +29,6 @@ SzczurEngine/
 
 1. Teraz wystarczy skompilować.
 
-1. Na końcu trzeba skopiować folder z repo `out/Assets` do `bin/x64/Debug/` i/lub `bin/x64/Release/`
-
 ## Jak zmienić branch?
 
 1. Klikamy prawym przyciskiem myszy na `src` i wybieramy `Exclude From Project`
